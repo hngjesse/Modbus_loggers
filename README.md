@@ -270,5 +270,7 @@ git clone https://github.com/hngjesse/Modbus_loggers.git
 
 ## License
 
-This project is intended for internal use in industrial and solar monitoring systems.
-All rights reserved © 2025 — Hng Jesse.
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
+
+Copyright (c) 2025 H'ng Yee Shean.
